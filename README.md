@@ -2,7 +2,7 @@
 
 **One sound per track, from your own folders, and single hits straight out of loops.** A free VST3 plugin for macOS from West 9 Studios.
 
-[**Download SL One Shot 1.0.1 (build 12)**](https://github.com/west9studios/SL-One-Shot-Releases/releases/latest) · 1.8 MB · 28 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
+[**Download SL One Shot 1.0.2 (build 14)**](https://github.com/west9studios/SL-One-Shot-Releases/releases/latest) · 1.8 MB · 28 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
 
 ![SL One Shot: the files, a loop with its hits marked, and how the hit is played](Screenshots/SL_One_Shot_main_GUI.png)
 
@@ -29,7 +29,7 @@ After that it tells you when there is a new version, and installs it when you sa
 ## What's new
 
 - Small fixes and improvements, so everything works as it should.
-- New in the family: Wire Desk, which draws app, web and phone screens as wireframes, and Wax Lyrical, which helps you write songs.
+- The other West 9 products are easier to look through: five in a row, in About and in Help.
 
 ## More from West 9 Studios
 
