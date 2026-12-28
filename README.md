@@ -2,7 +2,7 @@
 
 **One sound per track, from your own folders, and single hits straight out of loops.** A free VST3 plugin for macOS from West 9 Studios.
 
-[**Download SL One Shot 1.0 (build 9)**](https://github.com/west9studios/SL-One-Shot-Releases/releases/latest) · 1.8 MB · 27 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
+[**Download SL One Shot 1.0.1 (build 12)**](https://github.com/west9studios/SL-One-Shot-Releases/releases/latest) · 1.8 MB · 28 December 2026 · macOS 13 or later, Apple silicon and Intel · no account or licence key
 
 ![SL One Shot: the files, a loop with its hits marked, and how the hit is played](Screenshots/SL_One_Shot_main_GUI.png)
 
@@ -28,7 +28,8 @@ After that it tells you when there is a new version, and installs it when you sa
 
 ## What's new
 
-- Housekeeping only: the download page now shows just the newest version.
+- Small fixes and improvements, so everything works as it should.
+- New in the family: Wire Desk, which draws app, web and phone screens as wireframes, and Wax Lyrical, which helps you write songs.
 
 ## More from West 9 Studios
 
@@ -42,6 +43,8 @@ After that it tells you when there is a new version, and installs it when you sa
 - [Film Deck](https://github.com/west9studios/Film-Deck-Releases): edit video on your Mac.
 - [Film Player](https://github.com/west9studios/Film-Player-Releases): watch your films in almost any format, right where they are.
 - [Code Desk](https://github.com/west9studios/Code-Desk-Releases): lightweight code-editing for your Mac.
+- [Wire Desk](https://github.com/west9studios/Wire-Desk-Releases): draw screens as wireframes that people and AIs can build from.
+- [Wax Lyrical](https://github.com/west9studios/Wax-Lyrical-Releases): write songs with rhymes, syllables and ideas beside you.
 
 ### VST3 plugins
 
